@@ -24,6 +24,7 @@
 - **说漏嘴**：选项里有时藏着说漏嘴的一句，选了会被怀疑；带不知情的她出委托也会让人起疑。怀疑攒满就是坏结局。
 - **空洞**：玩法照着绝区零 1.0 的电视墙做。翻雪花电视、打以骸、开宝箱、坐电梯换层；53 种格子画面（含 13 种以骸）都是逐帧动画。四位女主各有专属的路：艾莲剪开铁丝网，妮可炸开裂墙，安比给机关通电，朱鸢撤掉治安局封锁线。
 - **结局**：四条个人线，一共七个结局，没有死亡结局。打出任意结局会拿到“伊埃斯的记忆芯片”，二周目才能走后宫结局。
+- **配音**：四位女主和玲的 1252 句台词都有配音，是用 AI 克隆的声音（不是官方配音，也不代表配音演员本人）。
 
 ## 下载和运行
 
@@ -31,7 +32,7 @@
 
 | 文件 | 说明 |
 |---|---|
-| `SixthStreetDiaries-1.0.1-win.zip` | 完整游戏，约 149 MB，不带角色配音 |
+| `SixthStreetDiaries-1.0.1-win.zip` | 完整游戏，约 185 MB，带角色配音 |
 
 1. 把压缩包整个解压（右键 → 全部解压缩），不要在压缩包里直接双击。
 2. 双击 `SixthStreetDiaries.exe`。游戏没有数字签名，第一次打开时 Windows 可能提示“已保护你的电脑”：点“更多信息 → 仍要运行”。
@@ -59,6 +60,7 @@
 - 《绝区零》及其角色、世界观和游戏内使用的背景音乐，版权归 HoYoverse / miHoYo 所有。
   © All rights reserved by miHoYo. Other properties and any right, title, and interest thereof and therein (intellectual property rights included) not derived from Zenless Zone Zero belong to their respective owners.
 - 立绘、CG、背景和电视墙动画由 AI 模型生成（NoobAI-XL 加本地训练的 LoRA、本地视频模型）。以骸图标用官方图鉴图片去底、改色制成，电视墙上的以骸动画由它们生成；六分街地图照着玩家整理的「六分街-地图一览」描绘；音效用 ffmpeg 合成。
+- 角色语音为 AI 合成（CosyVoice 3 克隆音色），不是官方配音，也不代表配音演员本人。
 - 剧本初稿：Gemini；代码和改稿：Claude Code；难度平衡：Codex。作者负责方向、剧本审校、美术挑选和试玩。
 - 权利方如认为不妥，请开 Issue 联系，会及时下架。
 
@@ -74,4 +76,4 @@
 
 An unofficial, free, non-commercial fan visual novel based on *Zenless Zone Zero*, drawn in a Helltaker-like style. By day you run the video store; by night you are the Proxy "Phaethon", taking commissions into the Hollow on a TV-wall board. Four heroines, seven endings. The game text is Chinese only. Windows 64-bit; download from [Releases](https://github.com/xingcanchen/sixth-street-diaries/releases/latest).
 
-Art, CGs and animations were generated with AI models; the Ethereal icons are recoloured from official compendium art. Zenless Zone Zero and the in-game background music belong to HoYoverse / miHoYo. © All rights reserved by miHoYo. Other properties and any right, title, and interest thereof and therein (intellectual property rights included) not derived from Zenless Zone Zero belong to their respective owners. If you are a rights holder and object to anything here, please open an issue and it will be taken down.
+Art, CGs and animations were generated with AI models; the Ethereal icons are recoloured from official compendium art. Character voices are AI voice clones, not the official voice actors. Zenless Zone Zero and the in-game background music belong to HoYoverse / miHoYo. © All rights reserved by miHoYo. Other properties and any right, title, and interest thereof and therein (intellectual property rights included) not derived from Zenless Zone Zero belong to their respective owners. If you are a rights holder and object to anything here, please open an issue and it will be taken down.
