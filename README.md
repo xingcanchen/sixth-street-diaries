@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ 下载 Windows 版</b></a>
+  <a href="https://github.com/xingcanchen/sixth-street-diaries/releases/latest"><b>⬇ 下载 Windows 版</b></a>
 </p>
 
 | | |
@@ -27,7 +27,7 @@
 
 ## 下载和运行
 
-到 [Releases](../../releases/latest) 下载：
+到 [Releases](https://github.com/xingcanchen/sixth-street-diaries/releases/latest) 下载：
 
 | 文件 | 说明 |
 |---|---|
@@ -72,6 +72,6 @@
 
 ## English
 
-An unofficial, free, non-commercial fan visual novel based on *Zenless Zone Zero*, drawn in a Helltaker-like style. By day you run the video store; by night you are the Proxy "Phaethon", taking commissions into the Hollow on a TV-wall board. Four heroines, seven endings. The game text is Chinese only. Windows 64-bit; download from [Releases](../../releases/latest).
+An unofficial, free, non-commercial fan visual novel based on *Zenless Zone Zero*, drawn in a Helltaker-like style. By day you run the video store; by night you are the Proxy "Phaethon", taking commissions into the Hollow on a TV-wall board. Four heroines, seven endings. The game text is Chinese only. Windows 64-bit; download from [Releases](https://github.com/xingcanchen/sixth-street-diaries/releases/latest).
 
 Art, CGs and animations were generated with AI models; the Ethereal icons are recoloured from official compendium art. Zenless Zone Zero and the in-game background music belong to HoYoverse / miHoYo. © All rights reserved by miHoYo. Other properties and any right, title, and interest thereof and therein (intellectual property rights included) not derived from Zenless Zone Zero belong to their respective owners. If you are a rights holder and object to anything here, please open an issue and it will be taken down.
