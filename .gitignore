@@ -1,0 +1,13 @@
+# 只放代码和说明；图片、音频、字体、存档和 Ren'Py 生成的文件都不进仓库
+*.rpyc
+*.rpyb
+*.rpa
+game/cache/
+game/saves/
+game/images/
+game/audio/
+game/gui/
+game/fonts/
+log.txt
+errors.txt
+traceback.txt
